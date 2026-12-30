@@ -1,3 +1,5 @@
+import ThemeToggle from './ThemeToggle'
+
 function Nav() {
   return (
     <nav className="nav">
@@ -8,6 +10,7 @@ function Nav() {
         <a href="#skills">Skills</a>
         <a href="#education">Education</a>
         <a href="#contact">Contact</a>
+        <ThemeToggle />
       </div>
     </nav>
   )
