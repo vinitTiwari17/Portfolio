@@ -1,0 +1,22 @@
+.section {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 32px;
+  padding: 72px 0;
+  border-top: 1px solid #e3e6e4;
+}
+.section h2 { font-size: 2.25rem; line-height: 1.2; letter-spacing: -0.02em; }
+.about p { font-size: 1.15rem; color: #56615c; margin-bottom: 16px; }
+
+.skill-row { padding-bottom: 24px; }
+.skill-row h3 { font-size: 1rem; margin-bottom: 10px; }
+.skill-row ul { display: flex; flex-wrap: wrap; gap: 10px; list-style: none; }
+.skill-row li {
+  padding: 6px 16px;
+  border: 1px solid #d5dbd8;
+  border-radius: 999px;
+}
+
+@media (max-width: 700px) {
+  .section { grid-template-columns: 1fr; padding: 48px 0; }
+}
