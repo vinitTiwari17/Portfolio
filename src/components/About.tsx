@@ -6,12 +6,17 @@ function About() {
       <h2>About me</h2>
       <div>
         <p>
-          I’m a self-taught web developer with a B.Tech in Computer Science
-          from Abdul Kalam Technical University (2020–2024).
+          I enjoy turning an idea into a working product that people can open
+          and use. I have built an error tracker, a community platform and a
+          reservation app.
         </p>
         <p>
-          I learn by building complete projects, from the React screen to the
-          Node.js API and the database.
+          My main focus is the frontend with React, and I can also work on the
+          backend with Node.js, Express and MongoDB.
+        </p>
+        <p>
+          I’m looking for a team where I can ship real features, learn from
+          code reviews and grow as a developer.
         </p>
       </div>
     </section>
