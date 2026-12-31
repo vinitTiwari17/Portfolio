@@ -1,0 +1,10 @@
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid #0f9d6c;
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .preview { transition: none; }
+}

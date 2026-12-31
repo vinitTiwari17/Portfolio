@@ -1,4 +1,5 @@
 import ThemeToggle from './ThemeToggle'
+import './a11y.css'
 
 function Nav() {
   return (
