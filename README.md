@@ -2,6 +2,8 @@
 
 My personal portfolio website, built with React, TypeScript and Vite.
 
+**Live site:** https://portfolio-iota-ruby-f2hl4kkd31.vercel.app/
+
 ## Features
 
 - Project cards with live and code links
