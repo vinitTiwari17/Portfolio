@@ -1,0 +1,13 @@
+.back-to-top {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: #0f7a55;
+  color: #fff;
+  text-decoration: none;
+}

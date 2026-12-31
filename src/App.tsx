@@ -5,6 +5,7 @@ import About from './components/About'
 import Skills from './components/Skills'
 import Education from './components/Education'
 import Contact from './components/Contact'
+import BackToTop from './components/BackToTop'
 import './components/mobile.css'
 
 function App() {
@@ -17,6 +18,7 @@ function App() {
       <Skills />
       <Education />
       <Contact />
+      <BackToTop />
     </main>
   )
 }
