@@ -5,6 +5,7 @@ import About from './components/About'
 import Skills from './components/Skills'
 import Education from './components/Education'
 import Contact from './components/Contact'
+import './components/mobile.css'
 
 function App() {
   return (

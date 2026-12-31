@@ -1,0 +1,21 @@
+@media (max-width: 600px) {
+  .container { padding: 0 18px; }
+
+  .nav { flex-direction: column; align-items: flex-start; gap: 12px; padding: 20px 0; }
+  .nav div { gap: 6px 18px; }
+  .nav div a { padding: 6px 0; }
+
+  .hero { padding: 40px 0 48px; }
+  .hero h1 { font-size: 2.25rem; }
+  .intro { font-size: 1rem; }
+  .actions { gap: 20px; }
+
+  .projects { padding: 48px 0; }
+  .projects h2,
+  .section h2 { font-size: 1.75rem; }
+  .preview { height: 220px; }
+  .preview span { width: 80%; font-size: 0.9rem; }
+  .preview span:nth-child(2) { transform: translateX(12px); }
+
+  .contact { padding: 64px 0 32px; }
+}
