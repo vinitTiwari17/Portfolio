@@ -1,0 +1,25 @@
+.theme-toggle {
+  padding: 6px 14px;
+  border: 1px solid #c9d1cd;
+  border-radius: 999px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+[data-theme='dark'] { color-scheme: dark; }
+[data-theme='dark'] body { background: #101412; color: #eef2f0; }
+[data-theme='dark'] .intro,
+[data-theme='dark'] .grid p,
+[data-theme='dark'] .about p,
+[data-theme='dark'] .contact p { color: #a9b5af; }
+[data-theme='dark'] .eyebrow,
+[data-theme='dark'] .hero em { color: #4fd1a0; }
+[data-theme='dark'] .button { background: #eef2f0; color: #101412; }
+[data-theme='dark'] .projects,
+[data-theme='dark'] .section,
+[data-theme='dark'] .contact,
+[data-theme='dark'] .skill-row li,
+[data-theme='dark'] .theme-toggle { border-color: #2b332f; }
