@@ -1,6 +1,8 @@
 import './contact.css'
 
 function Contact() {
+  const year = new Date().getFullYear()
+
   return (
     <footer id="contact" className="contact">
       <h2>Let’s work together</h2>
@@ -10,6 +12,7 @@ function Contact() {
         <a href="https://www.linkedin.com/in/vinittiwari1" target="_blank" rel="noreferrer">LinkedIn</a>
         <a href="https://github.com/vinitTiwari17" target="_blank" rel="noreferrer">GitHub</a>
       </div>
+      <p>© {year} Vinit Tiwari</p>
     </footer>
   )
 }
